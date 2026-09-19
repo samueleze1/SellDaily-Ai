@@ -1,0 +1,6 @@
+{
+  "name": "SellDaily AI",
+  "description": "Turn WhatsApp conversations into more sales. Your AI sales assistant for Nigerian businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+{
+  "projectId": "selldaily-ai",
+  "appId": "1:263617003428:web:d514b6b4896e8de3220b31",
+  "apiKey": "AIzaSyC_CTSNa9RAJ4DH1uKh6Wl9iJfehyC9ggY",
+  "authDomain": "selldaily-ai.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-selldailyai-d4337839-923d-4dbf-9bdb-73fdb736ebaa",
+  "storageBucket": "selldaily-ai.firebasestorage.app",
+  "messagingSenderId": "263617003428",
+  "measurementId": "",
+  "oAuthClientId": "263617003428-pekmithdm0vjeg2adn5vake2ccu48njp.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
+}

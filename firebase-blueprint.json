@@ -1,0 +1,109 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Merchant business profile and settings",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "businessName": { "type": "string" },
+        "phone": { "type": "string" },
+        "whatsappNumber": { "type": "string" },
+        "location": { "type": "string" },
+        "currency": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "email", "businessName", "createdAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Merchant inventory product",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerId": { "type": "string" },
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "price": { "type": "number" },
+        "costPrice": { "type": "number" },
+        "stock": { "type": "number" },
+        "sku": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "ownerId", "name", "price", "stock", "createdAt"]
+    },
+    "Customer": {
+      "title": "Customer",
+      "description": "Store customer contact and loyalty record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerId": { "type": "string" },
+        "name": { "type": "string" },
+        "phone": { "type": "string" },
+        "location": { "type": "string" },
+        "totalPurchases": { "type": "number" },
+        "orderCount": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "ownerId", "name", "phone", "createdAt"]
+    },
+    "Sale": {
+      "title": "Sale",
+      "description": "Recorded customer order or transaction",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerId": { "type": "string" },
+        "customerName": { "type": "string" },
+        "customerPhone": { "type": "string" },
+        "sellingPrice": { "type": "number" },
+        "profit": { "type": "number" },
+        "paymentMethod": { "type": "string" },
+        "status": { "type": "string" },
+        "receiptNumber": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "ownerId", "customerName", "sellingPrice", "receiptNumber", "createdAt"]
+    },
+    "Template": {
+      "title": "Template",
+      "description": "WhatsApp sales script and quick reply template",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerId": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "text": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "ownerId", "title", "text", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Merchant profile document matching user UID"
+    },
+    "/products/{productId}": {
+      "schema": "Product",
+      "description": "Products owned by the merchant"
+    },
+    "/customers/{customerId}": {
+      "schema": "Customer",
+      "description": "Customers managed by the merchant"
+    },
+    "/sales/{saleId}": {
+      "schema": "Sale",
+      "description": "Sales records logged by the merchant"
+    },
+    "/templates/{templateId}": {
+      "schema": "Template",
+      "description": "Quick reply templates customized by merchant"
+    }
+  }
+}
